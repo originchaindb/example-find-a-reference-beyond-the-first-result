@@ -1,0 +1,17 @@
+[
+  {
+    "id": "A",
+    "shape": "Round",
+    "season": "Spring"
+  },
+  {
+    "id": "B",
+    "shape": "Long",
+    "season": "Summer"
+  },
+  {
+    "id": "C",
+    "shape": "Round",
+    "season": "Autumn"
+  }
+]
