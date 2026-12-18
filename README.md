@@ -1,6 +1,6 @@
 # Find a reference beyond the first result
 
-**Botanical illustration** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3506) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-reference-beyond-the-first-result)
+**Botanical illustration** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3506)
 
 **Why ask for more than one match?** An illustrator needs several reference leaves. Searching with the same drawing you indexed will often return the drawing itself, which gives you nothing new.
 
